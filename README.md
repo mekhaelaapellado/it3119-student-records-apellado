@@ -1,4 +1,3 @@
-
 # Student Records Management System
 
 ## Project Description
